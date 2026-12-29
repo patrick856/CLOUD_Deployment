@@ -1,6 +1,13 @@
 document.addEventListener("DOMContentLoaded", () => {
     if (typeof menuData !== 'undefined') {
         renderMenu(menuData);
+        // Let incoming drink links land after the menu and its fonts are ready.
+        const target = document.getElementById(location.hash.slice(1));
+        if (target) {
+            document.fonts.ready.then(() => {
+                if (location.hash === '#' + target.id) target.scrollIntoView({ behavior: 'instant' });
+            });
+        }
     } else {
         console.error("Error: menuData not found.");
     }
@@ -42,7 +49,7 @@ function renderMenu(menu) {
 
         category.subcategories.forEach(subcategory => {
             html += `
-            <div class="subcategory">
+            <div class="subcategory" id="${subcategory.name.toLowerCase().replace(/\s+/g, '-')}">
                 <h3 class="subcategory-title">${subcategory.name}</h3>
                 ${subcategory.note ? `<p class="subcategory-note">${subcategory.note}</p>` : ''}
                 
