@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Cloud coffee shop website">
-    <title>CLOUD Cafe</title>
+    <title>CLOUD Cafe · Hurghada</title>
     <link rel="stylesheet" href="./css/styles.css">
 </head>
 
@@ -18,7 +18,7 @@
         </div>
 
         <ul class="nav-menu">
-            <li><a href="index.html">Home</a></li>
+            <li><a aria-current="page" href="index.html">Home</a></li>
             <li><a href="menu.html">Menu</a></li>
             <li><a href="visit.html">Visit</a></li>
         </ul>
@@ -26,12 +26,33 @@
     <main>
 
         <section class="hero-section">
-            <img class="hero-cloud-left cloud-alive" src="./masks/mobileheromaskleft.svg" alt="cloud">
-            <img class="hero-cloud-right cloud-alive" src="./masks/mobileheromaskright.svg" alt="cloud">
+            <img class="hero-cloud-left cloud-alive" src="./masks/mobileheromaskleft.svg" alt="">
+            <img class="hero-cloud-right cloud-alive" src="./masks/mobileheromaskright.svg" alt="">
             <div class="hero-content">  
-                <h1>Come for the coffee, stay in the clouds</h1>
+                <div class="hero-copy">
+                    <h1>Come for the coffee, stay in the clouds</h1>
+                    <a href="visit.html" class="location-link">
+                        <svg width="20" height="22" viewBox="0 0 20 22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <path d="M10 21S2 14 2 9a8 8 0 1 1 16 0c0 5-8 12-8 12Z"/>
+                            <circle cx="10" cy="9" r="2.8"/>
+                        </svg>
+                        Kawthar, Hurghada
+                    </a>
+                </div>
                 <div class="hero-img">
-                    <a href="menu.html"><span>Menu</span></a>
+                    <a href="menu.html">
+                        <svg viewBox="0 0 300 300" aria-hidden="true" fill="currentColor">
+                            <g fill="var(--blue)" transform="rotate(-5 150 150)">
+                                <path d="M32 135C11 104 34 68 64 82C76 46 116 45 132 57C168 18 225 43 209 82C238 78 241 109 216 115L217 138Z" fill="var(--cream)" stroke="currentColor" stroke-width="3" style="color:var(--blue)"/>
+                                <ellipse cx="93" cy="98" rx="8" ry="17"/>
+                                <ellipse cx="121" cy="98" rx="8" ry="17"/>
+                                <ellipse cx="237" cy="175" rx="51" ry="56" fill="none" stroke="var(--blue)" stroke-width="22"/>
+                                <path d="M17 124Q18 118 25 118H219Q227 118 227 126V165C227 300 17 300 17 165Z"/>
+                            </g>
+                            <path fill="var(--blue)" d="M34 27Q36 48 51 50Q36 52 34 73Q32 52 17 50Q32 48 34 27M258 40Q260 55 271 57Q260 59 258 74Q256 59 245 57Q256 55 258 40"/>
+                        </svg>
+                        <span>Menu</span>
+                    </a>
                 </div>
             </div>
         </section>
@@ -44,7 +65,7 @@
             </div>
             <div class="grid-cell">
                 <div class="about-text">
-                    <img src="./masks/mobileparagraphmask.svg" alt="little cloud">
+                    <img src="./masks/mobileparagraphmask.svg" alt="">
                     <p>Welcome to Cloud, a little corner designed to make you feel like you’re floating.</p>
                 </div>
             </div>
@@ -67,25 +88,26 @@
         </section>
 
         <section class="featured-section">
+            <h2>On ice</h2>
             <div class="featured-items">
-                <div class="featured-item">
-                    <p class="featured-name">Iced Caramel Latte</p>
-                    <img class="featured-image" src="./images/featured_1.webp" alt="Iced Matcha Latte">
+                <a class="featured-item" href="menu.html#iced-flavored-latte">
+                    <p class="featured-name">Flavored Lattes</p>
+                    <img class="featured-image" src="./images/featured_1.webp" alt="">
                     <img class="featured-over-cloud" src="./masks/mobilefeaturedovercloud.svg" alt="">
                     <img class="featured-under-cloud" src="./masks/mobilefeaturedundercloud.svg" alt="">
-                </div>
-                <div class="featured-item">
-                    <p class="featured-name">Iced Matcha Latte</p>
-                    <img class="featured-image" src="./images/featured_2.webp" alt="Iced Matcha Latte">
+                </a>
+                <a class="featured-item" href="menu.html#iced-matcha">
+                    <p class="featured-name">Iced Matcha</p>
+                    <img class="featured-image" src="./images/featured_2.webp" alt="">
                     <img class="featured-over-cloud" src="./masks/mobilefeaturedovercloud.svg" alt="">
                     <img class="featured-under-cloud" src="./masks/mobilefeaturedundercloud.svg" alt="">
-                </div>
-                <div class="featured-item">
-                    <p class="featured-name">Iced Caramel Latte</p>
-                    <img class="featured-image" src="./images/featured_3.webp" alt="Iced Matcha Latte">
+                </a>
+                <a class="featured-item" href="menu.html#iced-coffee">
+                    <p class="featured-name">Iced Coffee</p>
+                    <img class="featured-image" src="./images/featured_3.webp" alt="">
                     <img class="featured-over-cloud" src="./masks/mobilefeaturedovercloud.svg" alt="">
                     <img class="featured-under-cloud" src="./masks/mobilefeaturedundercloud.svg" alt="">
-                </div>
+                </a>
             </div>
             <div class="featured-CTA">
                 <a href="menu.html"><span>See Full Menu</span></a>
